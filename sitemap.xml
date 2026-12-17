@@ -91,4 +91,16 @@
     <priority>0.5</priority>
   </url>
   <url><loc>https://guiadaia.pages.dev/kit/</loc></url>
+  <url>
+    <loc>https://guiadaia.pages.dev/cliente-pede-preco-e-some-whatsapp-mensagens-prontas/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://guiadaia.pages.dev/como-montar-funil-de-vendas-com-ia-copywriting</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
